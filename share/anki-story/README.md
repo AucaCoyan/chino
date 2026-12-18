@@ -38,6 +38,18 @@ Copy the `anki-story` folder (with `SKILL.md` inside) to `~/.gemini/skills/`, so
 
 Then open `SKILL.md` and change the deck name under **Defaults** to the name of your own deck, exactly as it appears in Anki.
 
+### 3. Optional: install the challenge skill
+
+The `anki-story-challenge` skill writes harder stories. It uses your learned words plus about 10 new words from the front of your new-card queue, each repeated 2–3 times so you can guess them from context. The answers file includes a glossary of the new words.
+
+Copy the `anki-story-challenge` folder to `~/.gemini/skills/` too:
+
+```
+~/.gemini/skills/anki-story-challenge/SKILL.md
+```
+
+Open its `SKILL.md` and fill in your deck names under **Defaults**: the vocabulary decks for your known words, and the target deck whose new cards supply the new words.
+
 ## Usage
 
 In Gemini CLI, ask:
@@ -45,6 +57,12 @@ In Gemini CLI, ask:
 > Make me an Anki story
 
 You can also ask for a different length or deck, for example "make me a 300-character story from my HSK 2 deck". The story and its translation are saved in a `stories/` folder in the directory where you started Gemini CLI.
+
+For a harder story with new words, ask:
+
+> Make me a challenge story
+
+The new words aren't marked in the story. Try to work them out from context, then check the glossary at the end of the answers file.
 
 ## If your Gemini CLI doesn't recognize the skill
 
