@@ -7,7 +7,7 @@ It works with Gemini CLI (or any AI client that supports MCP servers and can fol
 ## What you need
 
 - **Anki desktop**, with a deck you're studying.
-- **The AnkiMCP add-on** (https://ankimcp.ai). It lets an AI read your Anki collection. Install it and restart Anki.
+- **The Anki add-on** from https://ankiweb.net/shared/info/124672614. It lets an AI read your Anki collection. In Anki, go to **Tools → Add-ons → Get Add-ons...**, enter the code `124672614`, then restart Anki.
 - **Gemini CLI.** The Gemini web app can't reach Anki on your computer, so you need the CLI.
 
 Anki must be open while you generate stories.
