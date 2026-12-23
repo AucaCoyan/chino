@@ -3,10 +3,20 @@
 Uses the AnkiConnect add-on, so Anki must be open. "First studied" is the
 first real answer in a card's review history; manual entries (Set Due Date,
 Forget, Reposition) are ignored, matching Anki's `introduced:` search.
+Grade Now counts as a real answer.
+
+Results are grouped by Anki day (shifted by --rollover, default 4am) and can
+also be saved as a CSV file.
+
+Deck filters match part of the deck name, subdecks included. The decks in
+DEFAULT_EXCLUDED_DECKS are always left out unless --no-default-excludes is
+given; edit that list to change them.
 
 Examples:
     python scripts/first_studied.py                      # last 7 days
-    python scripts/first_studied.py --days 30 --deck "HSK"
+    python scripts/first_studied.py --days 30 --deck HSK
+    python scripts/first_studied.py --exclude "Example Sentences"
+    python scripts/first_studied.py --no-default-excludes
     python scripts/first_studied.py --days 365 --csv first_studied.csv
     python scripts/first_studied.py --fields Simplified,Pinyin,Meaning
 """
