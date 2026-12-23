@@ -1,3 +1,7 @@
+scripts/__pycache__/*
 *_story.md
 *_translation*.md
 *_challenge.md
+
+*.csv
+*.ods*
